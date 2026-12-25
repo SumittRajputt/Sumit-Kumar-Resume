@@ -1,79 +1,61 @@
-# Sumit-Kumar-Resume
-**SUMIT KUMAR**
-📍 New Delhi, India
-📞 +91-8287281856 | 📧 [828kumarsumit@gmail.com](mailto:828kumarsumit@gmail.com)
-🔗 LinkedIn: www.linkedin.com/in/sumit-kumar-649b45381 | 🔗 GitHub: [github.com/yourprofile](https://github.com/SumittRajputt)
+# Sumit Kumar
 
----
+**Product-oriented Developer | Data Analyst | AI-Assisted Full-Stack Development**
 
-### **PROFESSIONAL SUMMARY**
+New Delhi, India · [GitHub](https://github.com/SumittRajputt)
 
-Aspiring Data Analyst with a Master’s in Data Science and hands-on experience in Python, SQL, Excel, and Power BI. Skilled in data cleaning, exploratory data analysis (EDA), and building dashboards to extract actionable insights. Strong analytical mindset with a focus on solving real-world business problems using data.
+## Professional summary
 
----
+Product-oriented developer and data analyst with hands-on experience in AI-assisted full-stack SaaS development, SQL, Python and business intelligence. Experienced in LLM integration, retrieval-augmented generation (RAG), structured AI coding workflows, application testing and deployment. Currently pursuing a master's in Computer Science (ML & AI Engineering).
 
-### **TECHNICAL SKILLS**
+## Selected experience
 
-* **Programming:** Python (Pandas, NumPy)
-* **Data Analysis:** SQL, Excel (Pivot Tables, VLOOKUP, Data Cleaning)
-* **Visualization:** Power BI, Tableau (if applicable)
-* **Tools:** Jupyter Notebook, Google Colab, Git & GitHub
-* **Concepts:** Data Cleaning, EDA, KPI Analysis, Data Visualization
+### myDigiBills — Independent SaaS project
 
----
+Founder & Solo Developer | Current
 
-### **PROJECTS**
+- Built and launched a multi-tenant business management platform for retailers and study libraries, from requirements and architecture to development, testing and deployment.
+- Supported billing, e-warranties, inventory, purchases, orders, subscriptions, payments and digital library management.
+- Previously reported portfolio milestones (December 2026): 6 active retailers, 2 active study libraries, 140 registered customers, 140 invoices, and 2 production releases.
+- Used React, TypeScript, Vite, Python, FastAPI, PostgreSQL, SQLAlchemy, Docker and GitHub Actions.
 
-Amazon Prime Content Analysis Dashboard (Power BI)
+[Product website](https://mydigibills.com) · Source code is private.
 
-• Developed an interactive Power BI dashboard analyzing 10K+ titles across genres, ratings, and release trends
-• Performed data cleaning and transformation to ensure accurate analysis
-• Designed KPI metrics and implemented slicers for dynamic filtering (content type, release year)
-• Created visualizations including genre distribution, rating vs popularity, and content growth over time
-• Identified key insights such as dominance of movies (~85%) and significant growth in content after 2000
+### hoppr.club — Data Analyst Intern
 
-Credit Risk Analysis using SQL
+July 2026 (one month)
 
-• Analyzed customer credit and transaction data using SQL to identify high-risk and low-risk customer segments
-• Performed data analysis using joins, aggregations, and CASE statements across multiple datasets
-• Evaluated spending patterns by city, merchant category, and customer behavior
-• Identified top customers contributing to highest transaction volume using advanced SQL queries
-• Derived insights on risk distribution and average transaction behavior across different customer segments
+- Identified center-level booking and revenue performance patterns to inform marketing and revenue recommendations.
+- Designed a proposed AI automation framework covering lead capture, conversion and revenue tracking across Academy and Pay-and-Play operations.
+- Developed a proposed facility acquisition framework covering opportunity identification and onboarding.
 
-Customer Segmentation using Python
+## Selected public projects
 
-• Performed data cleaning and exploratory data analysis (EDA) using Pandas and NumPy
-• Analyzed customer purchasing behavior to identify patterns and trends
-• Segmented customers into distinct groups for targeted marketing strategies
-• Visualized insights using charts to support data-driven decision making
+| Project | Skills and contribution |
+| --- | --- |
+| [Enterprise AI Knowledge Assistant](https://github.com/SumittRajputt/Infosys-AI-Knowledge-Assistant-Enterprise-GPT) | Collaborative course project; contributed as part of the backend team to a document-grounded RAG assistant. |
+| [Credit Risk Analysis](https://github.com/SumittRajputt/credit-risk-sql-project) | PostgreSQL, joins, aggregations and descriptive credit-score segmentation. |
+| [Amazon Prime Video Content Analysis](https://github.com/SumittRajputt/amazon-prime-analysis) | Python EDA, content distribution, genre analysis, ratings, popularity and four-category content segmentation. |
+| [Amazon Prime Power BI Dashboard](https://github.com/SumittRajputt/amazon-prime-dashboard) | Interactive report covering content type, genre, release year, ratings and talent frequency. |
 
----
+## Technical skills
 
-### **EDUCATION**
+| Area | Skills |
+| --- | --- |
+| Applied AI | Generative AI, LLM API integration, RAG, prompt and context engineering, AI-assisted engineering workflows |
+| Development | React, TypeScript, Vite, Python, FastAPI, REST APIs, PostgreSQL, SQLAlchemy, Alembic, Capacitor |
+| Analytics | SQL, Pandas, NumPy, Excel, Power BI, Tableau, Matplotlib, Seaborn, Plotly, EDA, KPI reporting |
+| Delivery | Git, GitHub Actions, Docker, CI/CD, regression testing, access control |
 
-**M.S. in Computer Science** (Machine Learning & AI Engineering)
-Woolf University (Accredited), in collaboration with Vishlesan I-Hub, IIT Patna (Pursuing)
-Duration: 15 months | Mode: Part-time (Online)
+## Education
 
-**Bachelor’s Degree**
-(Delhi University) | Aug 2023
+- **Master's in Computer Science (ML & AI Engineering)** — Woolf University, in collaboration with Vishlesan I-Hub, IIT Patna; pursuing, part-time online.
+- **Bachelor of Arts** — Delhi University, 2020–2023.
 
----
+## Certifications
 
-### **CERTIFICATIONS**
+Data Analytics (Woolf University) · SQL — Data Analysis and Querying · Python — Data Analysis · Power BI — Data Visualization and Dashboard Development · Excel — Data Analysis.
 
-• Data Analytics Certification – Woolf University
-• SQL Certification – Data Analysis and Querying
-• Python Certification – Data Analysis using Pandas and NumPy
-• Power BI Certification – Data Visualization and Dashboard Development
-• Excel Certification – Data Analysis (Pivot Tables, VLOOKUP, Data Cleaning)
+## Portfolio and contact
 
----
-
-### **ADDITIONAL INFORMATION**
-
-* Strong problem-solving and analytical skills
-* Quick learner with interest in AI, ML, and data-driven decision-making
-* Preparing for competitive exams alongside technical skill development
-
----
+Explore the [GitHub profile and public repositories](https://github.com/SumittRajputt) for project documentation, code and previews. This public portfolio résumé intentionally omits personal contact details. Full résumé and supporting credentials are available upon request.
